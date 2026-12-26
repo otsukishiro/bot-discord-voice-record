@@ -60,3 +60,5 @@ venv.bak/
 
 # Colab
 *.ipynb 
+# Voice transcripts contain real conversations; never commit
+recordings/transcripts.txt
